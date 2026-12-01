@@ -1,0 +1,14 @@
+# Nota: C-Order, 1 refers to the Y axis, 2 to the X axis
+# Calibration done on Thu May 28 13:45:02 2026
+poni_version: 2.1
+Detector: Pilatus1M
+Detector_config: {"orientation": 3}
+Distance: 0.19306824673380843
+Poni1: 0.09032417035198674
+Poni2: 0.04733152967483264
+Rot1: -0.6356419796821856
+Rot2: 0.0030932218396284507
+Rot3: 0.0
+Wavelength: 1.2398419843320025e-10
+# Calibrant: ito_calibrant
+# Image: fabio:///D:/LBL_data/printz_Nov2024/Good ITO references for instrument file/MAPbI_Control_S1_ITO.tif
